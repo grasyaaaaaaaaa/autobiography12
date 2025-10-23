@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<!-- saved from url=(0043)http://127.0.0.1:5501/gracelyn/autobio.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+   
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Autobiography</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #896790;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: lavender;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            border-bottom: 2px solid #0099ff;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        .image {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+        }
+        .epilogue {
+            font-style: italic;
+            text-align: center;
+            background: plum;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+        .header-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header Image: A scenic journey representing life -->
+        <img src="./1_files/3d22907d836592f3c6b8aaf56603afdd.jpg" alt="Path to Life" class="header-image">
+       
+        <h1>A Journey Through My Life</h1>
+       
+        <h2>Wanna Know Who Is Gracelyn?</h2>
+        <h3>YEP THAT WAS ME.</h3>
+        <p>Yes, that describes me as a child who knew nothing but playing.  A child who likes playing with other children in the morning and who, if no one finds her, never returns.  A child who is loved and treasured by all.  That was me as a child, enjoying every moment without worrying about the future.  But by the time she reached adulthood, everything had changed.</p>
+        <!-- Image for Chapter 1: Wanna Know Who Is Gracelyn -->
+        <img src="./1_files/yagit.jpg" alt="Gracelyn" class="image">
+        <hr>
+       
+        <h2>Early Years</h2>
+        <p>October 05, 2004 at Pajac Lapu-Lapu City. The day and the place I was born. I grew up in Sitio Balanghoy, Humay-Humay Gun-ob Lapu-Lapu City. We're I discover that I can do the things that adults do (household chores), and that's when my life starts.</p>
+        <!-- Image for Chapter 2: Early Years -->
+        <img src="./1_files/shet copy.jpg" alt="Early Years" class="image">
+        <hr>
+               
+        <h2>Personal Information</h2>
+        <p>Age: 21 years Old</p><p>
+        </p><p>Date of Birth: October 05, 2004</p>
+        <p>Birth of Date: Pajac Lapu-Lapu City</p>
+        <p>Martial Status: Single</p>
+        <p>Height: 5'0</p>
+        <p>Weight: 48 kls</p>
+        <p>Citizenship: Filipino</p>
+     
+        <hr>
+       
+        <h2>Education</h2>
+        <p>Elementary Education:</p>
+        <p>• 2011-2017: Elementary Diploma</p>
+        <p>• Pajo Elementary School</p>
+        <p>High School &amp; Senior High School Education:</p>
+        <p>• 2020-2023: High School &amp; Senior High School Diploma</p>
+        <p>• Pajo National High School</p>
+
+        <hr>
+           
+        <h2>Hobbies</h2>
+        <p>Singing</p>
+        <img src="./1_files/mamaw.jpg">
+        <p>Cooking</p>
+        <img src="./1_files/1.jpg">
+        <p>Reading</p>
+        <img src="./1_files/2.jpg">
+       
+        <div class="epilogue">
+            <h2>Epilogue: Looking Forward</h2>
+            <p>My story is far from over. With every new experience, I add pages to this ever-evolving autobiography. What's next? Only time – and a bit of courage – will tell. The end? Not quite – to be continued...</p>
+            <!-- Image for Epilogue: Past and Future -->
+            <img src="./1_files/omki.jpg">
+        </div>
+    </div>
+<!-- Code injected by live-server -->
+<script>
+    // <![CDATA[  <-- For SVG support
+    if ('WebSocket' in window) {
+        (function () {
+            function refreshCSS() {
+                var sheets = [].slice.call(document.getElementsByTagName("link"));
+                var head = document.getElementsByTagName("head")[0];
+                for (var i = 0; i < sheets.length; ++i) {
+                    var elem = sheets[i];
+                    var parent = elem.parentElement || head;
+                    parent.removeChild(elem);
+                    var rel = elem.rel;
+                    if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+                        var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+                        elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+                    }
+                    parent.appendChild(elem);
+                }
+            }
+            var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+            var address = protocol + window.location.host + window.location.pathname + '/ws';
+            var socket = new WebSocket(address);
+            socket.onmessage = function (msg) {
+                if (msg.data == 'reload') window.location.reload();
+                else if (msg.data == 'refreshcss') refreshCSS();
+            };
+            if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+                console.log('Live reload enabled.');
+                sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+            }
+        })();
+    }
+    else {
+        console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+    }
+    // ]]>
+</script>
+
+
+                                                                                                                                                                                                                                                                                                </body></html>
